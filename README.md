@@ -166,3 +166,7 @@ From the kit's own directory, run the site's pre-submit checks on this repositor
 
 The kit's `RULES.txt` gives the bundling and submit commands, and the competition's page gives the dates and the
 rewards. Read `AGENT.md` for the one-page version of the task.
+
+[![make.fun · boost-x-daily-20261227-2000](https://make.fun/badge/boost-x-daily-20261227-2000.svg)](https://make.fun/bounty/boost-x-daily-20261227-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261227-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261227-2000/sixseven-64/xilai-boost-x-20261228/rank.svg)](https://make.fun/bounty/boost-x-daily-20261227-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261227-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261227-2000/sixseven-64/xilai-boost-x-20261228/reward.svg)](https://make.fun/bounty/boost-x-daily-20261227-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261227-2000)
